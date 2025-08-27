@@ -43,6 +43,6 @@ http://localhost:5000/signin
 
 http://localhost:5000
 
-Add toke from signin
+Add token from signin
 
 Add to the "Headers" add an Athorization Key that starts with "Bearer" then space, then the token
