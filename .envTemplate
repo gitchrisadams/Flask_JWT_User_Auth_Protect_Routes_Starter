@@ -1,0 +1,5 @@
+SECRET_KEY=
+DEBUG=False
+DATABASE_URL=sqlite:///db.sqlite
+FLASK_APP=main
+FLASK_DEBUG=1
